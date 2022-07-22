@@ -1,0 +1,1 @@
+This project, called Journey Around the World, comes from Codecademy's Color Design course. The goal of this project is to take an exacting page and edit the color scheme to be visually appealing. 
